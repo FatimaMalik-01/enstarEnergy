@@ -1,0 +1,4 @@
+<?php
+//THIS FILE IS AUTO GENERATED, DO NOT MODIFY
+$mod_strings['LBL_ENS_PAYMENTS_AOS_PRODUCTS_FROM_ENS_PAYMENTS_TITLE'] = 'Payments';
+$mod_strings['LBL_POD_NUMBER'] = 'POD Number';

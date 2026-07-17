@@ -1,0 +1,24 @@
+input[type="date"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    font-weight: normal;
+}
+
+input[type="date"]:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+#lineItems .product_ens_service_locations_aos_products_quotes_1_name{
+    width: 80% !important;
+}
+#lineItems .product_ens_payments_aos_products_quotes_name{
+    width: 80% !important;
+}
+
+#lineItems td:has(.product_ens_payments_aos_products_quotes_name){
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,5 @@
+<?php
+//THIS FILE IS AUTO GENERATED, DO NOT MODIFY
+$mod_strings['LBL_ENS_PAYMENTS_ACCOUNTS_FROM_ENS_PAYMENTS_TITLE'] = 'Payments';
+$mod_strings['LBL_ACCOUNT_AOS_PRODUCTS_SUBPANEL'] = 'Utility Account Numbers';
+$mod_strings['LBL_ACCOUNT_ENS_SERVICE_LOCATIONS_SUBPANEL'] = 'Service Locations';

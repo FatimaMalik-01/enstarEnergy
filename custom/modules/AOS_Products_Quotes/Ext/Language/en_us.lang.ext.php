@@ -1,0 +1,15 @@
+<?php
+// WARNING: The contents of this file are auto-generated
+
+
+//THIS FILE IS AUTO GENERATED, DO NOT MODIFY
+$mod_strings['LBL_ENS_SERVICE_LOCATIONS_AOS_PRODUCTS_QUOTES_1_FROM_ENS_SERVICE_LOCATIONS_TITLE'] = 'Service Locations';
+
+
+
+$mod_strings['LBL_METER_NO'] = 'Meter No';
+
+
+//THIS FILE IS AUTO GENERATED, DO NOT MODIFY
+$mod_strings['LBL_ENS_PAYMENTS_AOS_PRODUCTS_QUOTES_FROM_ENS_PAYMENTS_TITLE'] = 'Payments';
+
